@@ -1,0 +1,13 @@
+{
+  "Main": "Trang Chính", "Farm": "Farm", "Teleport": "Dịch Chuyển", "Visual": "Hình Ảnh", "Misc": "Khác", "Settings": "Cài Đặt",
+  "Auto Farm": "Tự Động Farm", "Auto Quest": "Tự Động Nhận Quest", "Auto Raid": "Tự Động Raid", "Auto Mastery": "Tự Động Cày Mastery",
+  "Fast Attack": "Đánh Nhanh", "Auto Haki": "Tự Động Bật Haki", "Bring Mob": "Gom Quái", "Tween Speed": "Tốc Độ Bay", "Distance": "Khoảng Cách",
+  "Select Weapon": "Chọn Vũ Khí", "Select Material": "Chọn Nguyên Liệu", "Select Island": "Chọn Đảo", "Enabled": "Bật", "Disabled": "Tắt", "On": "Bật", "Off": "Tắt",
+  "Loading...": "Đang Tải...", "Loaded": "Đã Tải Xong", "Join Team": "Chọn Phe", "Marines": "Hải Quân", "Pirates": "Hải Tặc",
+  "Teleport To Sea": "Dịch Chuyển Qua Sea", "World 1": "Sea 1", "World 2": "Sea 2", "World 3": "Sea 3",
+  "Anti Lag": "Chống Lag", "ESP Player": "Hiện Vị Trí Người Chơi", "ESP Chest": "Hiện Rương", "ESP Fruit": "Hiện Trái Ác Quỷ",
+  "Save Config": "Lưu Cấu Hình", "Reset Config": "Xóa Cấu Hình",
+  "Teleporting...": "Đang Dịch Chuyển...", "Buying...": "Đang Mua...", "Not enough money": "Không Đủ Tiền", "Farm Started": "Đã Bắt Đầu Farm", "Farm Stopped": "Đã Dừng Farm",
+  "Desert": "Đảo Sa Mạc", "Frozen Village": "Làng Băng", "Magma Village": "Làng Núi Lửa", "Sky Island": "Đảo Trời", "Prison": "Nhà Tù",
+  "Fruit Notifier": "Thông Báo Trái", "Dark Blade": "Hắc Kiếm", "Leopard": "Báo", "Dragon": "Rồng", "Buddha": "Phật"
+}
